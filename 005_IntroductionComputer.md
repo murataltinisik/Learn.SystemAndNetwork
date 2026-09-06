@@ -61,7 +61,7 @@ Bellekler; **Hızlı erişim**, **sabit bilgi** ve **açılış süreçleri** i�
 | Görev | Açıklama |
 | --- | --- |
 | **CMOS** | Açılışın hangi sürücüden yapılacağı bilgisini tutar. |
-| **POST** | İşlemci, bellek ve ekran kartının çalışırlık tetsini yapar. |
+| **POST (Power on selft test)** | İşlemci, bellek ve ekran kartının çalışırlık tetsini yapar. |
 | **Shadowing** | İşlemcinin ilk çalışması için gereken biglileri diskten alıp belleğe koyar. |
 
 ### 2.2. BIOS Ses (Bip) Hata Kodları
