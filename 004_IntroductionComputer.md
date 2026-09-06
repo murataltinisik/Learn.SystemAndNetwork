@@ -55,7 +55,6 @@ Anakart üzerindeki veri trafiğini yöneten iki ana köprüden oluşur.
 NOT: Anakart Hızı, Kuzey köprüsü ve Güney köprüsü arasındaki hızdır ve bilgisayarın genel hızına doğrudan etki eder.
 ```
 
-
 ## ÖZET
 - Anakart donanımlara arındaki iletişim sağlayan taban bileşendir.
 - Form-Factor'ler AT ve ATX olmak üzere iki çeşittir ve ATX kendi içerisinde 4 alt türü vardır.
