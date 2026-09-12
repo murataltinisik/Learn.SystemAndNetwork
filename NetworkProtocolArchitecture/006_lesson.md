@@ -1,0 +1,13 @@
+# OSI (Open System Interconnection) Referans Modeli
+- Network iletişiminde ortak bi dil 1984 yılında kullanılmaya başlanmıştır.
+- 7 katmandan oluşur.
+- Her bir katman, alt katmandan hizmet alır; üst katmana hizmet verir.
+- Gönderici her bir katmanda veriye (pakete) kendi bilgisini ekler. Alıcı da çıkarır.
+- Ekleme işlemine **enkapsülasyon**, çıkarma işlemine de **deenkapsülasyon** adı verilir.
+    - 7. **Application Layer** (Uygulama Katmanı)
+    - 6. **Presentation Layer** (Sunum Katmanı)
+    - 5. **Session Layer** (Oturum Katmanı)
+    - 4. **Transport Layer** (Ulaşım Katmanı)
+    - 3. **Network Layer** (Ağ Katmanı)
+    - 2. **Data-Link Layer** (Veri Bağlantı katmanı)
+    - 1. **Physical Layer** (Fiziksel katman)
