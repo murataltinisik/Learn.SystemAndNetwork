@@ -1,4 +1,4 @@
-# 2. Binary → Decimal Dönüşümü
+# 1. Binary → Decimal Dönüşümü
 
 IP adresleri 32 bit uzunluğundadır ve 8'er bitlik dört oktete ayrılır. Her oktet, 2'nin kuvvetlerine (2⁷'den 2⁰'a) karşılık gelen bit değerlerinin toplanmasıyla decimal karşılığına dönüştürülür.
 
